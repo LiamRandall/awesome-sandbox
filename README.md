@@ -163,9 +163,9 @@ This is the most lightweight form of sandboxing, where isolation is enforced by 
   - **Shopify Scripts** - uses WASM for safe execution of custom scripts
   - **Fastly Compute@Edge** - uses WASM for edge computing
   - **Wasmtime** - server-side WASM runtime
-  - [**CNCF wasmCloud** ↓](#425-cncf-wasmcloud-deny-by-default-webassembly-components-on-your-own-cluster) - runs WASM components as sandboxed workloads on Windows, Linux, Mac, or Kubernetes
-  - [**Cosmonic Desktop** ↓](#426-cosmonic-desktop-local-webassembly-sandboxes-for-agents-tools-and-mcp-servers) - runs agents, tools, and applicaitons as isolated WebAssembly sandboxes on a developer's machine
-  - [**Cosmonic Control** ↓](#427-cosmonic-control-kubernetes-native-webassembly-with-brokered-credentials) - run millions of sandboxed agents, tools, and applications as WebAssembly components on Kubernetes, with ingress, policy, and credential brokering
+  - [**CNCF wasmCloud** ↓](#425-cncf-wasmcloud-deny-by-default-webassembly-components-on-your-own-cluster) - a multi-tenant sandbox that runs WASM components on Windows, Linux, Mac, or Kubernetes
+  - [**Cosmonic Desktop** ↓](#426-cosmonic-desktop-local-webassembly-sandboxes-for-agents-tools-and-mcp-servers) - runs agents, tools, and applications as isolated WebAssembly sandboxes on a developer's machine
+  - [**Cosmonic Control** ↓](#427-cosmonic-control-kubernetes-native-webassembly-with-brokered-credentials) - runs millions of sandboxed agents, tools, and applications as WebAssembly components on Kubernetes, with ingress, policy, and credential brokering
   - **Docker+WASM** - Docker Desktop now supports WASM containers
   - **Kubernetes** - supports WASM workloads through various runtimes
 
@@ -776,7 +776,7 @@ While the platforms above are specialized sandboxing runtimes, the broader categ
 
 ### **4.25. CNCF wasmCloud: Deny-by-Default WebAssembly Components on Your Own Cluster**
 
-* **Overview:** CNCF wasmCloud is an open-source project, at the CNCF's Incubating level, for running WebAssembly components on Kubernetes, in a datacenter or at the edge. A component starts with no files, network or environment access, and the host grants each capability separately. Many components share one host, so it packs more densely than a container per workload; typically applications are measured in kilobytes.
+* **Overview:** CNCF wasmCloud is an open-source, multi-tenant sandbox for WebAssembly components, at the CNCF's Incubating level. It runs on Kubernetes, in a datacenter or at the edge. A component starts with no files, network or environment access, and the host grants each capability separately. Many components share one host, so it packs more densely than a container per workload; typically applications are measured in kilobytes.
 * **Built on:** [WebAssembly](#webassembly-wasm) components on Wasmtime
 * **GitHub:** [wasmCloud/wasmCloud](https://github.com/wasmCloud/wasmCloud)
 * **Website:** [wasmcloud.com](https://wasmcloud.com/)
